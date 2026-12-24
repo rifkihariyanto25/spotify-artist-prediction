@@ -26,3 +26,7 @@ An analysis of the most popular songs and artists on Spotify in 2023, with a pre
 
 - The test MSE is lower with the 80:20 split (3.21 × 10^17) than with the 50:50 split (4.47 × 10^17).
 - The model is trained on data from a single period, so the 2024 results are estimates based on 2023 patterns, not a time series forecast.
+
+## License
+
+[MIT License](LICENSE). Copyright (c) 2025 Rifki Aditya Hariyanto. Keep this copyright notice when you copy or reuse the code.
